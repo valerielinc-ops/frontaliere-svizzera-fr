@@ -26119,13 +26119,13 @@
 {"path":"fr/trouver-emploi-suisse/recherche-dipl-readaptation-professionnelle-des-soins-infirmiers/","hash":"2b98ea39ea777820846fc8746b50ce80bc22f051a6cde70b87e33ebadaf6b46a"}
 {"path":"fr/trouver-emploi-suisse/recherche-dipl-reinach-bl/","hash":"0cf01a0dfbe643e841e90af5584666ac58b83230e5ca589cea3041a2121d4e8d"}
 {"path":"fr/trouver-emploi-suisse/recherche-dipl-rheinfelden/","hash":"98f31af12d1c4004411834e06e81f218550c19cbbe305d8d36e8e85f7592f57c"}
-{"path":"fr/trouver-emploi-suisse/recherche-dipl-sage-biel-bienne/","hash":"a9d345fd01da96d12345331c9c9ec0a2c1742c871dc28a80782103d83152c3c9"}
+{"path":"fr/trouver-emploi-suisse/recherche-dipl-sage-biel-bienne/","hash":"36d2de39dc16be3f61c2b61e5d53e1faf20ea817943d8238a8806bfbf7fbbb6a"}
 {"path":"fr/trouver-emploi-suisse/recherche-dipl-sage-burgdorf/","hash":"52efcb9701f928371c83f0a4dd59b7d8d0d04863f125c68259c256cd77e9e19f"}
 {"path":"fr/trouver-emploi-suisse/recherche-dipl-sage-hirslanden-klinik/","hash":"510b472f272123cd3aed7870ac998eb1c8682424bd422542061de312bf879f1f"}
 {"path":"fr/trouver-emploi-suisse/recherche-dipl-sage-hoch-health-ostschweiz/","hash":"2ee5d0f9b539b33bae0dab3f74d6987caa36ba26462254d79fb729b6fd7031a6"}
 {"path":"fr/trouver-emploi-suisse/recherche-dipl-sage-spital-emmental/","hash":"284399d0b407296e289666e43a2729311b8ee1206e6f70567cf83c7bac2df3ab"}
-{"path":"fr/trouver-emploi-suisse/recherche-dipl-sage-zurich/","hash":"8e7d345d6fc59700bd0d81a8c37b868715a1a1bd213b395e6dc73461849e58cc"}
-{"path":"fr/trouver-emploi-suisse/recherche-dipl-sage/","hash":"0e36a1e99432ef76ebb804fa281ae58aed5d78e363dc97820d5c25dc502295c2"}
+{"path":"fr/trouver-emploi-suisse/recherche-dipl-sage-zurich/","hash":"3749f5e388dbd00fe8a35ef19af15789db229f27e084f015df09fceabbe56412"}
+{"path":"fr/trouver-emploi-suisse/recherche-dipl-sage/","hash":"e6b325484a00349e4753f56259a5bbb5b495e0c30e0a75ffd3567b298245724a"}
 {"path":"fr/trouver-emploi-suisse/recherche-dipl-sarnen/","hash":"68a8b0a7ac0600e4731103119985d32d5fc5a798601bf387d7ba1c4038f7d862"}
 {"path":"fr/trouver-emploi-suisse/recherche-dipl-schaffhausen/","hash":"cb9db5e5cd6f6dda8a309b27c00361a4025f22d6fd38f13ca9ef6a0e6980bd76"}
 {"path":"fr/trouver-emploi-suisse/recherche-dipl-schiers/","hash":"3a0700edc742686b5eb497147b0b0069d0f979700ad267da80efb8b64e2b8fe5"}
@@ -26368,7 +26368,7 @@
 {"path":"fr/trouver-emploi-suisse/recherche-dipl-sujet-de-soins-50/","hash":"8ecec3d9add2377bc143434523b095efe0f0cfa634f46ac4cb1eb513bd19c4f6"}
 {"path":"fr/trouver-emploi-suisse/recherche-dipl-technique-chirurgicale-specialisee-40-swiss-medical-network/","hash":"61a7a644cf8c904079a09f347303907d4f903ff05c8a15c58903f3fdaa0fb649"}
 {"path":"fr/trouver-emploi-suisse/recherche-dipl-technique-chirurgicale-specialisee-hf-ou-toa-80/","hash":"bcc2d734f748fac0f49432ced8618923733681739d0fa49bb1d28b6638e0ad6e"}
-{"path":"fr/trouver-emploi-suisse/recherche-dipl-ticino/","hash":"d8babaf200f694dfd4ea46a0c6438775cb399e9353095fd8829919f280ed5021"}
+{"path":"fr/trouver-emploi-suisse/recherche-dipl-ticino/","hash":"91d73a1075e233f336e38234a859b80a02b1d146e116e4ba9bb5d729eb7d86d5"}
 {"path":"fr/trouver-emploi-suisse/recherche-dipl-travailleurs-sociaux-en-fh-nottwil/","hash":"75bf3e95ee37eb128d8e90aab9f78e16400261e67c9ba17587436976df261b8e"}
 {"path":"fr/trouver-emploi-suisse/recherche-dipl-travailleurs-sociaux-en-fh-schweizer-paraplegiker-zentrum-spz/","hash":"93b2b385c029084afd101e02a7ec4ec907c8628f0da6fe831554b47c19d7142b"}
 {"path":"fr/trouver-emploi-suisse/recherche-dipl-travailleurs-sociaux-en-fh/","hash":"c9da9252d025a473fb1f97ad9a1adaa239eea4f630df66fc55a4e41111057c3d"}
@@ -35955,9 +35955,9 @@
 {"path":"fr/trouver-emploi-suisse/recherche-fanuc-rorschach/","hash":"6d28e9530653ff092785b794d361e272722916d9c7d37fdb76f4ad89b4bc616a"}
 {"path":"fr/trouver-emploi-suisse/recherche-farmaceutica-lugano/","hash":"d019438c5041c5a199c846564b2cfc815bae2abdde3f8efd6c5d7dc3f9e05c22"}
 {"path":"fr/trouver-emploi-suisse/recherche-farmaceutico-mendrisio/","hash":"dfec8a7eb296c53e6ca82fdfdc313981549893f82a1550797aa02c50a10c5e33"}
-{"path":"fr/trouver-emploi-suisse/recherche-farmaci-bern/","hash":"fe3bb442c5d1d12375d94048993f136f31807dc20204696100a0d219e7a1c880"}
-{"path":"fr/trouver-emploi-suisse/recherche-farmaci-luzern/","hash":"7a607ef56edfbb11874c6dee2156a65844a49f509b4d98e5c96f932252caae73"}
-{"path":"fr/trouver-emploi-suisse/recherche-farmacia-luzern/","hash":"8a7186554a047dd7396350dff3a8e8cfeb76910540beb4e394797c6b5799f26f"}
+{"path":"fr/trouver-emploi-suisse/recherche-farmaci-bern/","hash":"a1ce1cc93544d895561162078ee3072d53aa4b813971576f315afcce4e9101b3"}
+{"path":"fr/trouver-emploi-suisse/recherche-farmaci-luzern/","hash":"32166db6c1dcf3f7c03c589dc96cab4c50df5801677ec3fe7af5f826ca0c85dd"}
+{"path":"fr/trouver-emploi-suisse/recherche-farmacia-luzern/","hash":"83783f60ebe2d739bfa67fee1fdf6aa5d02eab05d2e7d0874240118d8f660ea8"}
 {"path":"fr/trouver-emploi-suisse/recherche-farmacia-munsterlingen/","hash":"f3cf184e7eaae3056383064aa5c7eb13fa4a3ae28ded5c82198fdff6f17eaf1b"}
 {"path":"fr/trouver-emploi-suisse/recherche-farmacologia-basel/","hash":"5a24222fc8169d74bdea48b76ac0185c9ac9072647690e07d7fab1c1358b0574"}
 {"path":"fr/trouver-emploi-suisse/recherche-fart-locarno/","hash":"7e204c864b54746d25ab1dc75b4c4dcf49137840a93ad2e07321065730e238dd"}
@@ -47588,9 +47588,9 @@
 {"path":"fr/trouver-emploi-suisse/recherche-internationaux-lugano/","hash":"38773c6ac9d8daebba00f3e8f0c3970d1605d0f3af6765e0097ee872764cc7e1"}
 {"path":"fr/trouver-emploi-suisse/recherche-internationaux-uzwil/","hash":"9994fc11c496994315069d72c2adb25db9ee4dd5c637d0d000b3d35af186c8d5"}
 {"path":"fr/trouver-emploi-suisse/recherche-internationaux-zurich/","hash":"1b1bd6d073b26d8c24956e88aabd547739b94383cd797839f63563305ce783f3"}
-{"path":"fr/trouver-emploi-suisse/recherche-internazionale-lausanne/","hash":"f5b4870839a236450581485a164cc6ae2c224e72fe5de0671e6bb3cfa69656fb"}
-{"path":"fr/trouver-emploi-suisse/recherche-internazionale-lugano/","hash":"b1c18c3840b06298f58202e861ffe640fa7dc820b4ebd6b1e10985d32c52e0d6"}
-{"path":"fr/trouver-emploi-suisse/recherche-internazionali-lugano/","hash":"8ce65cf5242bec1a6b7b76e2fb610517e6687cd4fba14a76b5bc9d357a2033b6"}
+{"path":"fr/trouver-emploi-suisse/recherche-internazionale-lausanne/","hash":"0c139cb6475827ab03f722e64b82b28434e05e5c586d49cc3704c43e86fe8b9a"}
+{"path":"fr/trouver-emploi-suisse/recherche-internazionale-lugano/","hash":"8a798616c401cb056d4b119b02b2f309732b4ce2da9ef904c476bb34081da3f6"}
+{"path":"fr/trouver-emploi-suisse/recherche-internazionali-lugano/","hash":"7def8cf6d0760ef249cc36f962ef7eb084b51961fa5a55ecf85249318bb6fbde"}
 {"path":"fr/trouver-emploi-suisse/recherche-internazioni-zurich/","hash":"9a4e8323e1455553691b32f7ccac19f1f6530c1170b7b8192beb0dbee045bfe7"}
 {"path":"fr/trouver-emploi-suisse/recherche-interne-a-infirmiere-3-aarau/","hash":"c53b4a1cdbf040643406b3d331b7f5c3beafb37377b5db5afcbcdd3f2ff1b19c"}
 {"path":"fr/trouver-emploi-suisse/recherche-interne-a-infirmiere-3-hirslanden-klinik/","hash":"f0c7488b6d1c4718148c95e35dd4ec198401438273be87c8ce4c86095c54d25b"}
@@ -47660,7 +47660,7 @@
 {"path":"fr/trouver-emploi-suisse/recherche-interne-sursee/","hash":"8237190df83852b23d1e0a13016a230abe3bdfeef3d66a2ccd2df3a8bc42e776"}
 {"path":"fr/trouver-emploi-suisse/recherche-interne-tafers/","hash":"5f6c2d0218168091775fd43cca0ce5f043e1586bac5acbab0650a2279aa64346"}
 {"path":"fr/trouver-emploi-suisse/recherche-interne-thun/","hash":"c6a8f3956cc6c86e8586bd26d99d9f8117d18f2b830dbb47e9bf97db563cc0e4"}
-{"path":"fr/trouver-emploi-suisse/recherche-interne-ticino/","hash":"322a6a7c64597b5c1514836116f4cbe16583280ac17bd950ab2949605e784379"}
+{"path":"fr/trouver-emploi-suisse/recherche-interne-ticino/","hash":"e839bde3268b29b27237d3e297df659a48dd200280251037882a80c55c3497b6"}
 {"path":"fr/trouver-emploi-suisse/recherche-interne-uster/","hash":"45ceab0bfc3ac49f559aed9d26d2ce7eed3cb3b76b8609567c0c2745ad22e4a1"}
 {"path":"fr/trouver-emploi-suisse/recherche-interne-uznach/","hash":"c1316633da3e24f213225cd11f3b246952ce884bb210bba8f6319452efddf3cf"}
 {"path":"fr/trouver-emploi-suisse/recherche-interne-weesen/","hash":"2429631d4aeb64569c3bf7ffb72b134d5265943e53c04cda1250191f606887a8"}
@@ -95198,4 +95198,4 @@
 {"path":"fr/trouver-emploi-suisse/recherche-sentir-solothurn/","hash":"e29a11fff299dc7df2191c1bf68380d6cd8a16f979a6edb911a9f2a26d833c07"}
 {"path":"fr/trouver-emploi-suisse/recherche-vacancies-visp/","hash":"d45a3c26f65d12dfbd86befcdf6e39460b2588c8b0cb150458155cce84eacd9d"}
 {"path":"fr/trouver-emploi-suisse/recherche-verfugt-weinfelden/","hash":"1dbc2cbe9a3a8a0fb334ee4f3ff334fe926abb0f3a4a2425d471520e0fd408f9"}
-{"type":"footer","counts":{"total":95197,"byKind":{"active-job":0,"expired-soft-landing":0,"legacy-slug-bridge":0,"previous-slugs-full-content":0,"cross-locale-reconciliation":0,"related-search-cluster":95170,"related-search-sitemap":0,"cf-hot-404-bridge":27}},"jobsSeoEmitterFingerprint":{"active-job":"7b6f36db79a7b43a18963bca48c407ff2f490ee7fc71edafe9baeb7a66601c64","cross-locale-reconciliation":"ed477e6449df0a2fe7b26f0d2cb97e88bdabe60d3646cbfea3f76b4ec7b4ba2e","expired-soft-landing":"2ae2a6441852f7567d89c8ab327926d704db7df6789ce7102cf37231af3e1da5","legacy-slug-bridge":"6ad70cc5de248e4d651108c465ba4b86932af336d766e9a56be2b1d9fbe1ec9a","previous-slugs-full-content":"976240db069b78d9140f9603c2169a46672e175db712249bfa4cf4b259a5b23c"},"renderFingerprint":{"active-job":"7b6f36db79a7b43a18963bca48c407ff2f490ee7fc71edafe9baeb7a66601c64","expired-soft-landing":"2ae2a6441852f7567d89c8ab327926d704db7df6789ce7102cf37231af3e1da5","legacy-slug-bridge":"6ad70cc5de248e4d651108c465ba4b86932af336d766e9a56be2b1d9fbe1ec9a","previous-slugs-full-content":"976240db069b78d9140f9603c2169a46672e175db712249bfa4cf4b259a5b23c","cross-locale-reconciliation":"ed477e6449df0a2fe7b26f0d2cb97e88bdabe60d3646cbfea3f76b4ec7b4ba2e"}}
+{"type":"footer","counts":{"total":95197,"byKind":{"active-job":0,"expired-soft-landing":0,"legacy-slug-bridge":0,"previous-slugs-full-content":0,"cross-locale-reconciliation":0,"related-search-cluster":95170,"related-search-sitemap":0,"cf-hot-404-bridge":27}},"jobsSeoEmitterFingerprint":{"active-job":"c585ed412d425ff84ad666162735606932b070e12db8a25c946cdf6867ba5a1f","cross-locale-reconciliation":"49487dde40b321d5e3990241be43d59b6529bb7e4a0a151c344b2fe6e1981894","expired-soft-landing":"41ccb720bb357b46bab954881b5cee7be953d2bdb11d6b4971d2709e7bc87833","legacy-slug-bridge":"7c24b99647b1bdc6fb196f5d61033ad3b09fbc06420f10939a2654b3a6683597","previous-slugs-full-content":"08f27c9c34e1adc2d4bd6c93ac3221b5d3d90e2a5d9eb8b3a3243dcaeee05d2d"},"renderFingerprint":{"active-job":"c585ed412d425ff84ad666162735606932b070e12db8a25c946cdf6867ba5a1f","expired-soft-landing":"41ccb720bb357b46bab954881b5cee7be953d2bdb11d6b4971d2709e7bc87833","legacy-slug-bridge":"7c24b99647b1bdc6fb196f5d61033ad3b09fbc06420f10939a2654b3a6683597","previous-slugs-full-content":"08f27c9c34e1adc2d4bd6c93ac3221b5d3d90e2a5d9eb8b3a3243dcaeee05d2d","cross-locale-reconciliation":"49487dde40b321d5e3990241be43d59b6529bb7e4a0a151c344b2fe6e1981894"}}
