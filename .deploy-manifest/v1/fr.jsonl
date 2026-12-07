@@ -8580,7 +8580,7 @@
 {"path":"fr/trouver-emploi-suisse/recherche-assurances-delemont/","hash":"2c8e79481db6d6bdafe8f8e3e435688c010516d669906b06d5aac06adba2d117"}
 {"path":"fr/trouver-emploi-suisse/recherche-assurances-fribourg/","hash":"dca283e05bd83eb8161fb2b12449df93044553b5ba0bff73f7ecf3133c5093df"}
 {"path":"fr/trouver-emploi-suisse/recherche-assurances-glarus/","hash":"9d479f61ae174be24ec268a66029e66d6699b107c91b32c382462a76504276d7"}
-{"path":"fr/trouver-emploi-suisse/recherche-assurances-lausanne/","hash":"29bc917005e0e43d8629f85c0ff722396857faedeb7d82458cfd0b6137b02be5"}
+{"path":"fr/trouver-emploi-suisse/recherche-assurances-lausanne/","hash":"7135725c755ed94110be61ad65c17e727e9fdea8a301ceca8b98447ec3d84116"}
 {"path":"fr/trouver-emploi-suisse/recherche-assurances-luzern/","hash":"52f6be2ce43f357630aae44d179739fda40cf25d47accd85618032404bc8b4e1"}
 {"path":"fr/trouver-emploi-suisse/recherche-assurances-montreux/","hash":"7e30f152986681a375051eddf49ce0d78160ed76465087fa7feae0491653e66f"}
 {"path":"fr/trouver-emploi-suisse/recherche-assurances-moudon/","hash":"0dca52c659cab59b38c703340730a6da563167ccb472aed7228bdf3d4bd9f205"}
@@ -17448,7 +17448,7 @@
 {"path":"fr/trouver-emploi-suisse/recherche-collaborateur-trice-logistique-boutique-en-ligne/","hash":"ca714a6d99a03eaf769958dcdca4e721189c1e031869520ed2204e98c697435f"}
 {"path":"fr/trouver-emploi-suisse/recherche-collaborateur-trice-logistique-jumbo-division-der-coop-genossenschaft/","hash":"6f6f514073d115cbae33d7ece568744f0dc5a3f090df57746f935dd49be96311"}
 {"path":"fr/trouver-emploi-suisse/recherche-collaborateur-trice-logistique-schwyz/","hash":"482a9b870705ed1f58dd87f369bc40c99da80a364446bfbb4d7f86b82f94baa4"}
-{"path":"fr/trouver-emploi-suisse/recherche-collaborateur-trice-logistique/","hash":"44e66d7f3ebeb76095244653caebe36c13013c8dc5d5e3496fd2cb3bfed0f833"}
+{"path":"fr/trouver-emploi-suisse/recherche-collaborateur-trice-logistique/","hash":"ef57ebcddf6edfb3b60396a4694d9844e48f3f3182c6f777fac807eebd912aa8"}
 {"path":"fr/trouver-emploi-suisse/recherche-collaborateur-trice-manor-ag/","hash":"2fba936dd9e99449622a5c3a264efdc1d4485942006d554ab2e25d81f2febb6b"}
 {"path":"fr/trouver-emploi-suisse/recherche-collaborateur-trice-nachtverlad-chur/","hash":"f026a75a47398071b6723cbe9b5817785291d609eace42732207d487edfed062"}
 {"path":"fr/trouver-emploi-suisse/recherche-collaborateur-trice-nachtverlad-coop-genossenschaft/","hash":"7bae661cf1aefa09c3860796979ed92f1d82fc37be1dd022822d773d91515a10"}
@@ -17647,7 +17647,7 @@
 {"path":"fr/trouver-emploi-suisse/recherche-collaborateurs-moudon/","hash":"8992964d8550de19c440159bc91ec6e2fd5c8d80fc3808c61bd49d69ada6188e"}
 {"path":"fr/trouver-emploi-suisse/recherche-collaborateurs-munchenstein/","hash":"1650e55b39de50d150d04a10b6b3a61431645ca64955300f8d6ed870ffab5a26"}
 {"path":"fr/trouver-emploi-suisse/recherche-collaborateurs-nendaz/","hash":"c2893291d1f112e616fa85792f8b807677282930fe4ea5b387277ed45aa6c465"}
-{"path":"fr/trouver-emploi-suisse/recherche-collaborateurs-neuchatel/","hash":"e61d4b73783543512e16aa623d2503c394923a379526c8ba590cee8321926204"}
+{"path":"fr/trouver-emploi-suisse/recherche-collaborateurs-neuchatel/","hash":"af249a01a80d98d3e9a2ad576e0c6532aa8a7a132044eb0c4d16be46dcc31aea"}
 {"path":"fr/trouver-emploi-suisse/recherche-collaborateurs-neuendorf/","hash":"e9a65af0ac90fb2a22803c3623f70ace720aa67338fc740b250b313f87d84e18"}
 {"path":"fr/trouver-emploi-suisse/recherche-collaborateurs-nurensdorf/","hash":"4e544eac606d8fcb2e3d6e3710f4bcdb7b5f7d3b784bd6656047a00f8ff66816"}
 {"path":"fr/trouver-emploi-suisse/recherche-collaborateurs-nyon/","hash":"d38b5617593f64a258e6b7acce8dd334402f29baf3893547c235371a963e27f3"}
@@ -76353,7 +76353,7 @@
 {"path":"fr/trouver-emploi-suisse/recherche-savoir-ticino/","hash":"6c2e99ae3cc69febb47caeb128f3abed8e0432bda748a284dcc77d6d32f24e17"}
 {"path":"fr/trouver-emploi-suisse/recherche-savoir-winterthur/","hash":"8661d756877d50684ee073f0731781009076405d76830ac68c755e06926f8897"}
 {"path":"fr/trouver-emploi-suisse/recherche-savoir-zollikofen/","hash":"0874b1c48355679cccc00cf87216f607f259067b44ec7fe1f4e9bbe4ae2c1cbd"}
-{"path":"fr/trouver-emploi-suisse/recherche-savoir-zug/","hash":"8d78be35de342da4549a62aa22d068a2af42ffa23a34d657657e3aecc8466ba7"}
+{"path":"fr/trouver-emploi-suisse/recherche-savoir-zug/","hash":"4b28a848be6f7e32a3dd452dc76b7b07ddd32993561a651e099a4331e8510ff1"}
 {"path":"fr/trouver-emploi-suisse/recherche-savoir-zurich-flughafen/","hash":"e8f5205b57aeee161efe371ede203617715e8ea87fb581769dc16b5a113f6135"}
 {"path":"fr/trouver-emploi-suisse/recherche-savoir-zurich/","hash":"aa8369e6753df78aa1496bb1ae9889c18ba499994a10bd29153bc6d31cdd7d31"}
 {"path":"fr/trouver-emploi-suisse/recherche-saxophone-enseignant-de-l-ecole-secondaire-50-kanton-aargau/","hash":"4dd18004e08b977874230d71f52612bb0493c5453b8790e9c28c62c9aa690585"}
@@ -87762,7 +87762,7 @@
 {"path":"fr/trouver-emploi-suisse/recherche-technicien-logistique-evenements-h-f/","hash":"77af48fe4242c385b13782a50da55b19490392015495ed6adfbbd1ed5dfe120e"}
 {"path":"fr/trouver-emploi-suisse/recherche-technicien-logistique-production-senior-a-temps-complet-h-f-d/","hash":"3a29965b45a3fd1cb5fbc298fba646466186722f6939f19a5bb83188ad0badfa"}
 {"path":"fr/trouver-emploi-suisse/recherche-technicien-lonay/","hash":"f38e8ac4fbc488b3a07145e7f71000b4a18469479aa28028aebf0730e17a989c"}
-{"path":"fr/trouver-emploi-suisse/recherche-technicien-lugano/","hash":"e612db70bb0f5ec4d22da2cae5006b642500cbcaafa0c4497cf4d207800cec40"}
+{"path":"fr/trouver-emploi-suisse/recherche-technicien-lugano/","hash":"e644878d85eeca14e5a714c7fdfea2f83beee0a9b54fa095f02d6be52d4f4302"}
 {"path":"fr/trouver-emploi-suisse/recherche-technicien-luzern/","hash":"1bdd5a8504b78002b9986188b17401c90d5eb80429f86b57db22fa15b25c562b"}
 {"path":"fr/trouver-emploi-suisse/recherche-technicien-m-w-d-grand-hotel-kronenhof/","hash":"b4be25db0d409f440183b1a766108a8c19273bd1478dd03a6e2e29a9c9722323"}
 {"path":"fr/trouver-emploi-suisse/recherche-technicien-maintenance-infrastructures-h-f-a-100-rennaz/","hash":"497b413317d40e06e9a1da8fbda93759de20b38299379d2a1a34b166d96a3e49"}
@@ -94136,7 +94136,7 @@
 {"path":"fr/trouver-emploi-suisse/recherche-vendeur-vendeuse-de-voitures-safenwil/","hash":"90bdf782c79d3b70f3e7c441faaf226c1e1b13ad61e16b8304281e7851713b06"}
 {"path":"fr/trouver-emploi-suisse/recherche-vendeur-vendeuse-de-voitures/","hash":"f3206c8615bbee3fdc7ee60eae09ba240351e9876b3ee12363de7f33810a101c"}
 {"path":"fr/trouver-emploi-suisse/recherche-vendeur-vendeuse-denner-ag/","hash":"3679ae6c63cb5c368290ab4669bad921590053f2958417eb02626410e77dfd40"}
-{"path":"fr/trouver-emploi-suisse/recherche-vendeur-vendeuse-denner-sa/","hash":"cf49a6dc0be80f8e77d0369f074983376e3156e59ee06ed265c8b413ccfdeec8"}
+{"path":"fr/trouver-emploi-suisse/recherche-vendeur-vendeuse-denner-sa/","hash":"82bda77cf735e8cbdd2c5e6c2de41e27a1c41130bf1cd27f12029d80cd8231fa"}
 {"path":"fr/trouver-emploi-suisse/recherche-vendeur-vendeuse-denner/","hash":"8d61208cb1f08194312a2288a70d112d34919e485cfb1fc6abad7c14d690abb6"}
 {"path":"fr/trouver-emploi-suisse/recherche-vendeur-vendeuse-do-jumbo-division-der-coop-genossenschaft/","hash":"220a42ce08c777360baa19a79b96c2c531de812d845c5e5ddc14f35597728a97"}
 {"path":"fr/trouver-emploi-suisse/recherche-vendeur-vendeuse-do-winterthur/","hash":"18102aceae4e90afef9346166bfabd6d2056beebf123fe83a7bff07e95c876da"}
@@ -95991,4 +95991,4 @@
 {"path":"fr/trouver-emploi-suisse/recherche-sentir-solothurn/","hash":"e29a11fff299dc7df2191c1bf68380d6cd8a16f979a6edb911a9f2a26d833c07"}
 {"path":"fr/trouver-emploi-suisse/recherche-vacancies-visp/","hash":"d45a3c26f65d12dfbd86befcdf6e39460b2588c8b0cb150458155cce84eacd9d"}
 {"path":"fr/trouver-emploi-suisse/recherche-verfugt-weinfelden/","hash":"1dbc2cbe9a3a8a0fb334ee4f3ff334fe926abb0f3a4a2425d471520e0fd408f9"}
-{"type":"footer","counts":{"total":95990,"byKind":{"active-job":0,"expired-soft-landing":0,"legacy-slug-bridge":0,"previous-slugs-full-content":0,"cross-locale-reconciliation":0,"related-search-cluster":95963,"related-search-sitemap":0,"cf-hot-404-bridge":27}},"jobsSeoEmitterFingerprint":{"active-job":"b677568f48672cc3be7ca2666a15dceba7bd990e7ef02fe19854fd7b1b387456","cross-locale-reconciliation":"73cdbee3c177b5dc0a645f65646a878165fa9759fc0ff756e2fcfc8684795032","expired-soft-landing":"f584a0ca98f29f18138478b2936f2c994ba7da0ab1df10dd49addd636c62162a","legacy-slug-bridge":"9443e8d31d11a71666985dc5b3d596b881ca3b85fa3e9b1b727d96162b6c9a86","previous-slugs-full-content":"6653eae694823e8e27a08368dd977ecd986d9e1d01ccad1b448cab076d317d5d"},"renderFingerprint":{"active-job":"b677568f48672cc3be7ca2666a15dceba7bd990e7ef02fe19854fd7b1b387456","expired-soft-landing":"f584a0ca98f29f18138478b2936f2c994ba7da0ab1df10dd49addd636c62162a","legacy-slug-bridge":"9443e8d31d11a71666985dc5b3d596b881ca3b85fa3e9b1b727d96162b6c9a86","previous-slugs-full-content":"6653eae694823e8e27a08368dd977ecd986d9e1d01ccad1b448cab076d317d5d","cross-locale-reconciliation":"73cdbee3c177b5dc0a645f65646a878165fa9759fc0ff756e2fcfc8684795032"}}
+{"type":"footer","counts":{"total":95990,"byKind":{"active-job":0,"expired-soft-landing":0,"legacy-slug-bridge":0,"previous-slugs-full-content":0,"cross-locale-reconciliation":0,"related-search-cluster":95963,"related-search-sitemap":0,"cf-hot-404-bridge":27}},"jobsSeoEmitterFingerprint":{"active-job":"371264d0c3ad62337fd2bcd9bf7703a9ffef6c0c67c1bb46260b177d9d67a03d","cross-locale-reconciliation":"ae83cebb69107af130609c8b14907a8e5e86b7699a630e9f429e753eab814101","expired-soft-landing":"3017eab1df5edd42276dbbf960c49483c6eabc6fe27c1b33eab372d220748a8d","legacy-slug-bridge":"a62e3dcd2a661e8705a0e4a02ef665ea798ed6ad5a7a3781f46fe9f4a8c7d770","previous-slugs-full-content":"036cdc0851c533cd8b207e4c776d6ad8fa80482331aaeb6436c096461aa8c1cd"},"renderFingerprint":{"active-job":"371264d0c3ad62337fd2bcd9bf7703a9ffef6c0c67c1bb46260b177d9d67a03d","expired-soft-landing":"3017eab1df5edd42276dbbf960c49483c6eabc6fe27c1b33eab372d220748a8d","legacy-slug-bridge":"a62e3dcd2a661e8705a0e4a02ef665ea798ed6ad5a7a3781f46fe9f4a8c7d770","previous-slugs-full-content":"036cdc0851c533cd8b207e4c776d6ad8fa80482331aaeb6436c096461aa8c1cd","cross-locale-reconciliation":"ae83cebb69107af130609c8b14907a8e5e86b7699a630e9f429e753eab814101"}}
